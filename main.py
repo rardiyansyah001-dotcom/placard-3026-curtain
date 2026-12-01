@@ -7,9 +7,9 @@ Writes one single-sentence museum wall card to /output/entry.txt.
 import os
 
 LINE = (
-    "Shower curtain, c. 2026: a plastic sheet hung to keep water in the bath, "
-    "which clung coldly to its owner's legs each morning and was cursed more "
-    "than any appliance in the house."
+    "Laundry basket, c. 2026: a ventilated plastic tub kept on the bedroom "
+    "floor, in which dirty clothes waited until no clean clothes remained "
+    "and its owner was forced to wash them."
 )
 
 
